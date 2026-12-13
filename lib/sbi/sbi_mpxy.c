@@ -713,7 +713,7 @@ out:
 	return ret;
 }
 
-int sbi_mpxy_send_message(u32 channel_id, u8 msg_id,
+int sbi_mpxy_send_message(u32 channel_id, u32 msg_id,
 			  unsigned long msg_data_len,
 			  unsigned long *resp_data_len)
 {

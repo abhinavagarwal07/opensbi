@@ -77,7 +77,7 @@ static const struct mpxy_rpmi_service_data *mpxy_find_rpmi_srvid(u32 message_id,
 	int mid = 0;
 
 	for (mid = 0; mid < data->num_services; mid++) {
-		if (srv[mid].id == (u8)message_id)
+		if (srv[mid].id == message_id)
 			return &srv[mid];
 	}
 

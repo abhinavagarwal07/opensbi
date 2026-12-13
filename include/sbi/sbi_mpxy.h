@@ -177,7 +177,7 @@ int sbi_mpxy_write_attrs(u32 channel_id, u32 base_attr_id, u32 attr_count);
  * Send a message over a MPXY channel.
  * In case if response is not expected, resp_data_len will be NULL.
  */
-int sbi_mpxy_send_message(u32 channel_id, u8 msg_id,
+int sbi_mpxy_send_message(u32 channel_id, u32 msg_id,
 					unsigned long msg_data_len,
 					unsigned long *resp_data_len);
 
