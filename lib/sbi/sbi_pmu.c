@@ -1058,7 +1058,7 @@ unsigned long sbi_pmu_num_ctr(void)
 	return (num_hw_ctrs + SBI_PMU_FW_CTR_MAX);
 }
 
-int sbi_pmu_ctr_get_info(uint32_t cidx, unsigned long *ctr_info)
+int sbi_pmu_ctr_get_info(unsigned long cidx, unsigned long *ctr_info)
 {
 	int width;
 	union sbi_pmu_ctr_info cinfo = {0};
